@@ -1,0 +1,78 @@
+ <!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kengaytirilgan Parol Generator</title>
+    <style>
+   
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 Parol Generator</h1>
+        <div class="subtitle">Xavfsiz va kuchli parollar yarating</div>
+
+        <div class="password-display">
+            <div id="password">************</div>
+            <button class="copy-btn" onclick="copyPassword()">📋 Nusxa olish</button>
+            <div class="strength-meter">
+                <div class="strength-bar" id="strengthBar"></div>
+            </div>
+            <div class="strength-text" id="strengthText">Kuchlilik: -</div>
+        </div>
+
+        <div class="control-group">
+            <label>Parol uzunligi: <span id="lengthValue">12</span></label>
+            <div class="slider-container">
+                <input type="range" id="lengthSlider" min="4" max="32" value="12">
+            </div>
+        </div>
+
+        <div class="checkbox-group">
+            <label>
+                <input type="checkbox" id="uppercase" checked>
+                Katta harflar (A-Z)
+            </label>
+            <label>
+                <input type="checkbox" id="lowercase" checked>
+                Kichik harflar (a-z)
+            </label>
+            <label>
+                <input type="checkbox" id="numbers" checked>
+                Raqamlar (0-9)
+            </label>
+            <label>
+                <input type="checkbox" id="symbols" checked>
+                Belgilar (!@#$%^&*)
+            </label>
+        </div>
+
+        <div class="advanced-options">
+            <h3>⚙️ Qo'shimcha sozlamalar</h3>
+            <label>Cheklanadigan belgilar:</label>
+            <input type="text" id="excludeChars" class="exclude-input" placeholder="Masalan: il1O0 (bu belgilar kiritilmaydi)">
+            <label>
+                <input type="checkbox" id="noSimilar">
+                O'xshash belgilarni chiqarib tashlash (il1|0Oo)
+            </label>
+        </div>
+
+        <button class="generate-btn" onclick="generatePassword()">🔄 Yangi parol yaratish</button>
+
+        <div class="history-section">
+            <div class="history-header">
+                <h3>📜 Yaratilgan parollar</h3>
+                <button class="clear-history" onclick="clearHistory()">Tozalash</button>
+            </div>
+            <div id="historyList"></div>
+        </div>
+    </div>
+
+    <script>
+
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
